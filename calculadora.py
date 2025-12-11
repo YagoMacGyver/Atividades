@@ -32,35 +32,35 @@ while True:
     print("| Finalizar   -> Sair    |\n")
     operacao = input("Digita a operação: \n")
 
-    if operacao == "SAIR" or operacao == "Sair" or operacao == "sair":
-        print("Programa finalzado...")
-        break
+if operacao == "SAIR" or operacao == "Sair" or operacao == "sair":
+    print("Programa finalzado...")
+    break
 
-    n1 = float(input("Número 1: "))
-    n2 = float(input("Número 2: "))
+n1 = float(input("Número 1: "))
+n2 = float(input("Número 2: "))
 
-    if operacao == "+":
-        print(f"Resultado: {n1} + {n2} = {ad(n1,n2)}")
-        print('\n') 
-        print('\n')
-        print(delimit)
-    elif operacao == "-":
-        print(f"Resultado: {n1} - {n2} = {sub(n1,n2)}")
-        print('\n')
-        print('\n')
-        print(delimit)
-    elif operacao == "/":
-        print(f"Resultado: {n1} / {n2} = {div(n1,n2)}")
-        print('\n')
-        print('\n')
-        print(delimit)
-    elif operacao == "*":
-        print(f"Resultado: {n1} * {n2} = {mult(n1,n2)}")
-        print('\n')
-        print('\n')
-        print(delimit)
-    else:
-        print("Operação inválida") 
-        print('\n')
-        print('\n')
-        print(delimit)
+if operacao == "+":
+    print(f"Resultado: {n1} + {n2} = {ad(n1,n2)}")
+    print('\n') 
+    print('\n')
+    print(delimit)
+elif operacao == "-":
+    print(f"Resultado: {n1} - {n2} = {sub(n1,n2)}")
+    print('\n')
+    print('\n')
+    print(delimit)
+elif operacao == "/":
+    print(f"Resultado: {n1} / {n2} = {div(n1,n2)}")
+    print('\n')
+    print('\n')
+    print(delimit)
+elif operacao == "*":
+    print(f"Resultado: {n1} * {n2} = {mult(n1,n2)}")
+    print('\n')
+    print('\n')
+    print(delimit)
+else:
+    print("Operação inválida") 
+    print('\n')
+    print('\n')
+    print(delimit)
